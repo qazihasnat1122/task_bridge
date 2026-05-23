@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "25647745801",
+    "project_id": "managment-app-cad5c",
+    "storage_bucket": "managment-app-cad5c.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:25647745801:android:ac1b0479c09a81b0a3e1d8",
+        "android_client_info": {
+          "package_name": "com.example.task_bridge"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBzB61R7mfImZeqUJtzWqVmwCF-Q45_T6s"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
